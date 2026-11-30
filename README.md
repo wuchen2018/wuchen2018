@@ -60,6 +60,12 @@
 
 [概率论视频（10集）](https://wuchen2018.github.io/probability-book/experiments/#videos) · [大模型视频（2集）](https://wuchen2018.github.io/llm-engineer-book/experiments/#videos)
 
+## 三国杀 DIY
+
+我自己设计了两个三国杀 DIY 武将，借助 AI 把技能写成代码，可以安装到开源游戏“无名杀”里试打。
+
+[查看武将设计、代码与安装方法](https://github.com/wuchen2018/noname-diy)
+
 ## 在哪里能找到我
 
 我在[B站](https://space.bilibili.com/271305784)用纸和笔讲大模型，在[知乎](https://www.zhihu.com/people/fffar)写概率论和数学科普。
