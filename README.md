@@ -24,7 +24,7 @@
 
 一本适合自学的概率论与数理统计教材。我用大白话讲，不跳步，从直观出发，把各种分布和知识点串起来，也讲到它们在 AI 里怎么用。书里还有部分考研真题和算法岗面试概率题。
 
-[GitHub 仓库](https://github.com/wuchen2018/probability-book) · [两篇前言](https://github.com/wuchen2018/probability-book#前言) · [Python 实验代码](https://github.com/wuchen2018/probability-book/tree/main/code) · [我为什么写这本书](https://wuchen2018.pages.dev/articles/why-probability-book.html) · [介绍视频](https://www.bilibili.com/video/BV1p5sf6NEUn/)
+[GitHub 仓库](https://github.com/wuchen2018/probability-book) · [两篇前言](https://github.com/wuchen2018/probability-book#前言) · [Python 实验代码](https://github.com/wuchen2018/probability-book/tree/main/code) · [我为什么写这本书](https://wuchen2018.pages.dev/articles/why-probability-book.html) · [介绍视频](https://www.bilibili.com/video/BV1p5sf6NEUn/) · [交互实验](https://wuchen2018.github.io/visual-probability/)
 
 ### 《一个大模型工程师的诞生》
 
@@ -32,7 +32,7 @@
 
 写给想做大模型算法工程师的人。从计算机基础和必要的数学讲起，一路讲到 Transformer、微调、RAG 和部署；后半本写数据、协作和求职，这些是入职以后每天都要面对的事。
 
-[GitHub 仓库](https://github.com/wuchen2018/llm-engineer-book) · [前言](https://wuchen2018.pages.dev/articles/llm-book-preface.html)
+[GitHub 仓库](https://github.com/wuchen2018/llm-engineer-book) · [前言](https://wuchen2018.pages.dev/articles/llm-book-preface.html) · [交互实验](https://wuchen2018.github.io/llm-engineer-book/experiments/)
 
 ### 《收到：一个算法工程师的六年》
 
@@ -43,16 +43,6 @@
 [我为什么写这本书](https://wuchen2018.pages.dev/articles/received-preface.html) · [图书介绍](https://github.com/wuchen2018/algorithm-engineer-book)
 
 出版进展会在这里、B站和知乎同步。
-
-## 网页交互实验
-
-《看得见的概率论》是独立的开源交互学习项目，包含40个例子。不用安装软件，也不用写代码，可以直接在线操作，也可以下载后离线使用。各页面保留《大白话概率论》的对应章节和样章说明。
-
-[看得见的概率论 · 在线体验](https://wuchen2018.github.io/visual-probability/) · [查看项目源码](https://github.com/wuchen2018/visual-probability)
-
-《一个大模型工程师的诞生》尚未正式出版，目前开放2个交互实验，其余将在出版后开放。
-
-[大模型 · 已开放2个实验](https://wuchen2018.github.io/llm-engineer-book/experiments/)
 
 ## 教学视频
 
