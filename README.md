@@ -44,12 +44,6 @@
 
 出版进展会在这里、B站和知乎同步。
 
-## 教学视频
-
-《大白话概率论》已公开10集动画视频；《一个大模型工程师的诞生》尚未出版，先开放Softmax选词和注意力QKV两集。
-
-[概率论视频（10集）](https://wuchen2018.github.io/probability-book/experiments/#videos) · [大模型视频（2集）](https://wuchen2018.github.io/llm-engineer-book/experiments/#videos)
-
 ## 三国杀 DIY
 
 我自己设计了几个三国杀 DIY 武将，借助 AI 把技能写成代码，可以安装到开源游戏“无名杀”里试打。
